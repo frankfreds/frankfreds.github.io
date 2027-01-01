@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chima Umeaku</title>
+<meta name="claude:search" content="An academic personal website for an engineering education Ph.D. student, with a photo, short bio, research areas, current projects, publications, experience and contact details. It looks like a clean faculty home page with a deep red top band and a white body. Also called a personal academic site, researcher homepage or online CV.">
+<meta name="description" content="Chima Umeaku, Ph.D. student in Engineering Education at the University of Georgia. Research on accessibility, Universal Design for Learning, engineering ethics and design justice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141213);--ink:light-dark(#1b1a1a,#eeeae8);--soft:light-dark(#5c5757,#b3acaa);--band:light-dark(#8e1b2c,#5a1320);--bandink:#fff;--sand:light-dark(#f5ede4,#221d1c);--line:light-dark(#e6dfd8,#332c2b);--acc:light-dark(#a8182f,#ff8a9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:700}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:18px}
+a{color:var(--acc);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--band);color:var(--bandink)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap}
+header b{font-size:17px;margin-right:auto}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{color:var(--bandink);text-decoration:none;font-size:14.5px;padding:10px 10px;border-radius:6px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+</style>
+<header><div class="wrap"><b>Chima Umeaku</b>
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#news">News</a><a href="#contact">Contact</a></nav></div></header>
+
+<style>
+.hero{background:var(--band);color:var(--bandink);padding:40px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,56px);letter-spacing:-.01em}
+.hero .role{font-size:18px;margin:12px 0 20px;opacity:.92}
+.hero p.lead{font-size:19px;line-height:1.5;max-width:34em;margin:0 0 26px}
+.hero figure{margin:0}
+.hero img{width:100%;aspect-ratio:600/535;object-fit:cover;border-radius:14px;display:block}
+.hero figcaption{font-size:13px;margin-top:8px;opacity:.85}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-size:15px;font-weight:500}
+.links a.main{background:#fff;color:#8e1b2c;border-color:#fff}
+.links a:hover,.links a:focus-visible{background:rgba(255,255,255,.18);outline:2px solid #fff;outline-offset:2px}
+.links a.main:hover{background:#fff}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero figure{order:-1;max-width:420px}}
+</style>
+<div class="hero"><div class="wrap">
+<div>
+<h1>Chima Umeaku</h1>
+<p class="role">Ph.D. student in Engineering Education · University of Georgia · ACCESS Lab</p>
+<p class="lead">I study how people learn to become engineers, and how we can make engineering fair and open to everyone, especially for disabled students and workers.</p>
+<div class="links">
+<a class="main" href="mailto:chima.umeaku@uga.edu">Email me</a>
+<a href="https://scholar.google.com/citations?user=YKtHiegAAAAJ">Google Scholar</a>
+<a href="https://orcid.org/0009-0007-8567-116X">ORCID</a>
+<a href="https://www.linkedin.com/in/chima-umeaku">LinkedIn</a>
+</div>
+</div>
+<figure><img src="chima.jpg" alt="Chima Umeaku presenting at a podium, pointing to his slides"><figcaption>Presenting "Barriers within Design" at ASEE 2026, Charlotte, NC</figcaption></figure>
+</div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+.about p{margin:0 0 14px;max-width:62ch}
+.facts{background:var(--sand);border-radius:14px;padding:22px 24px}
+.facts dl{margin:0;display:grid;gap:12px}
+.facts dt{font-size:13px;color:var(--soft)}
+.facts dd{margin:0;font-weight:500}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+<div>
+<h2>About me</h2>
+<p>I am a Ph.D. student in Engineering, with an emphasis in Engineering Education &amp; Transformative Practice, at the University of Georgia. I work as a Graduate Research Assistant in the ACCESS Lab with my advisor, Dr. Rachel Figard.</p>
+<p>My research looks at how and where people learn to engineer. I focus on accessibility, Universal Design for Learning, engineering ethics and design justice, in engineering school and in the workplace.</p>
+<p>Before my Ph.D., I worked for more than six years in IT at Nnamdi Azikiwe University in Nigeria. I managed a computer-based testing system of 500 computers, ran the library software and websites, and trained staff and students. I also hold an M.Sc. in Advanced Computer Science from Northumbria University in the UK.</p>
+</div>
+<div class="facts"><dl>
+<div><dt>Program</dt><dd>Ph.D. in Engineering, University of Georgia (expected May 2030)</dd></div>
+<div><dt>Lab</dt><dd>ACCESS Lab, Engineering Education Transformations Institute</dd></div>
+<div><dt>Advisor</dt><dd>Dr. Rachel Figard</dd></div>
+<div><dt>Methods</dt><dd>Survey design, cognitive interviews, thematic analysis, mixed methods</dd></div>
+<div><dt>Open to</dt><dd>Research collaboration in engineering education</dd></div>
+</dl></div>
+</div></section>
+
+<style>
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.area{border-top:4px solid var(--acc);padding:16px 2px 0}
+.area h3{font-size:19px;margin-bottom:8px}
+.area p{margin:0;color:var(--soft);font-size:15.5px}
+</style>
+<section id="research"><div class="wrap">
+<h2>Research areas</h2>
+<div class="areas">
+<div class="area"><h3>Accessibility in engineering</h3><p>How disabled students and workers experience engineering programs, internships and co-ops, and what makes them more accessible.</p></div>
+<div class="area"><h3>Universal Design for Learning</h3><p>Using UDL to find barriers in engineering education, and to design learning that works for more people, in and outside the classroom.</p></div>
+<div class="area"><h3>Engineering ethics and design justice</h3><p>How engineers reason about fairness and who their designs include or leave out.</p></div>
+<div class="area"><h3>Learning outside the classroom</h3><p>Informal and industry learning, such as training workshops, and how to evaluate what people learn there.</p></div>
+</div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--sand);border-radius:14px;padding:22px 24px}
+.card .tag{font-size:13px;color:var(--acc);font-weight:500}
+.card h3{font-size:19px;margin:6px 0 10px}
+.card p{margin:0;font-size:15.5px}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Current projects</h2>
+<div class="proj">
+<div class="card"><span class="tag">ACCESS Lab · Survey research</span><h3>Accessibility in engineering internships and co-ops</h3><p>Building and testing a survey instrument on accessibility and disability inclusion in engineering work-based learning, using cognitive interviews to refine the items.</p></div>
+<div class="card"><span class="tag">ACCESS Lab · Program evaluation</span><h3>Computer vision training workshops</h3><p>Learning evaluator for the NPSA &amp; UGA Computer Vision Workshops for the pecan processing industry, in collaboration with UGA Manufacturing Living Labs. I design surveys, observe sessions, interview facilitators and write evaluation reports.</p></div>
+<div class="card"><span class="tag">UGA Graduate School grant · Project lead</span><h3>Through Our Lens</h3><p>A reflective photography and collage community archive for Engineering Education Ph.D. students, funded by a Student Success &amp; Well-Being Grant. With Dr. Sarah Jane Bork and Dr. Rachel Figard.</p></div>
+</div>
+</div></section>
+
+<style>
+.pubgroup{margin-bottom:34px}
+.pubgroup h3{font-size:18px;margin-bottom:12px;color:var(--soft);font-weight:500}
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pubs li{padding-left:16px;border-left:3px solid var(--line);max-width:80ch}
+.pubs li.me{border-left-color:var(--acc)}
+.pubs .venue{color:var(--soft)}
+.pubs a{overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--soft);margin:0 0 20px}
+</style>
+<section id="publications"><div class="wrap">
+<h2>Publications</h2>
+<p class="note">A red line marks papers where I am first author.</p>
+<div id="pubs"></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0}
+.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row .when{color:var(--soft);font-size:15px}
+.row h3{font-size:17.5px;margin-bottom:4px}
+.row .org{font-size:15px;color:var(--soft)}
+.row p{margin:6px 0 0;font-size:15.5px;max-width:70ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:44px}
+.two ul{margin:0;padding-left:18px}
+.two li{margin-bottom:8px}
+@media(max-width:700px){.row{grid-template-columns:1fr;gap:2px}.two{grid-template-columns:1fr}}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="tl" id="tl"></div>
+<div class="two">
+<div><h3 style="font-size:20px;margin-bottom:12px">Education</h3><ul>
+<li><b>Ph.D. in Engineering</b> (Engineering Education &amp; Transformative Practice), University of Georgia, 2025 to 2030 (expected)</li>
+<li><b>M.Sc. in Advanced Computer Science</b>, Northumbria University, UK, 2024. Thesis: Usability testing of academic websites</li>
+<li><b>B.Eng. in Electronics and Computer Engineering</b>, Nnamdi Azikiwe University, Nigeria, 2013</li>
+</ul></div>
+<div><h3 style="font-size:20px;margin-bottom:12px">Awards and service</h3><ul>
+<li>Student Success &amp; Well-Being Grant, UGA Graduate School, 2026 to 2027 (project lead)</li>
+<li>SEER Center Travel Award, UGA, 2026</li>
+<li>Reviewer, ASEE Educational Research and Methods Division, 2026 and 2027</li>
+<li>ASEE student member since 2025 (ERM, Student and CoED Divisions)</li>
+<li>Certifications: Microsoft Certified Educator, CompTIA A+, Microsoft Technology Associate: Networking Fundamentals</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.news{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.news li{background:var(--sand);border-radius:14px;padding:18px 20px}
+.news b{display:block;color:var(--acc);font-size:14px;margin-bottom:4px}
+</style>
+<section id="news"><div class="wrap">
+<h2>News</h2>
+<ul class="news" id="newslist"></ul>
+</div></section>
+
+<style>
+footer{background:var(--band);color:var(--bandink);padding:48px 0}
+footer h2{color:#fff}
+footer p{margin:0 0 10px;font-size:17px}
+footer a{color:#fff}
+footer small{display:block;margin-top:28px;opacity:.8;font-size:13px}
+</style>
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:chima.umeaku@uga.edu">chima.umeaku@uga.edu</a></p>
+<p>Engineering Education Transformations Institute, University of Georgia, Athens, GA</p>
+<p><a href="https://eeti.uga.edu/people_post/chima-umeaku/">EETI profile</a> · <a href="https://scholar.google.com/citations?user=YKtHiegAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0009-0007-8567-116X">ORCID</a> · <a href="https://www.linkedin.com/in/chima-umeaku">LinkedIn</a></p>
+<small>Last updated December 2026</small>
+</div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+const S=window.SITE||{};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bold=s=>esc(s).replace(/Umeaku, C\.( F\.)?/g,m=>'<b>'+m+'</b>');
+const put=(id,html,msg)=>{document.getElementById(id).innerHTML=html||'<p class="note">'+msg+'</p>'};
+put('pubs',(S.publications||[]).map(g=>`<div class="pubgroup"><h3>${esc(g.heading)}</h3><ul class="pubs">${(g.papers||[]).map(p=>`<li${p.firstAuthor?' class="me"':''}>${bold(p.citation)} <span class="venue">${esc(p.venue)}</span>${p.link?` <a href="${esc(p.link)}">Link</a>`:''}</li>`).join('')}</ul></div>`).join(''),'Publications could not load. Check content.js for a missing comma or quote.');
+put('tl',(S.experience||[]).map(j=>`<div class="row"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div><p>${esc(j.text)}</p></div></div>`).join(''),'Experience could not load. Check content.js for a missing comma or quote.');
+put('newslist',(S.news||[]).map(n=>`<li><b>${esc(n.date)}</b>${esc(n.text)}</li>`).join(''),'News could not load. Check content.js for a missing comma or quote.');
+}
+</script>
+</body>
+</html>
